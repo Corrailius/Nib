@@ -1,10 +1,10 @@
-# Recludium-YDAYS
+# Nib
 ![please check you're connect en retry to view our logo](assets/image.png)
 
 
 
 
-# recludium: tiny terminal text editor (skeleton)
+# Nib: tiny terminal text editor (skeleton)
 
 Keys: arrows / Home / End / PgUp / PgDn, Backspace, Delete, Enter, Tab,
 Ctrl-S save, Ctrl-Q quit (press twice if unsaved).
@@ -49,4 +49,4 @@ Debug build: add `-DCMAKE_BUILD_TYPE=Debug` to the first command.
 
 -
 
-this project is a branching Repo from the recludium project directed towards YDAYS
+this project is a branching Repo from the Nib project directed towards YDAYS
