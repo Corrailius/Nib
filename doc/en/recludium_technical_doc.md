@@ -1,16 +1,16 @@
-# Recludium — Technical Documentation
+# Nib — Technical Documentation
 
 *Version 0.1 · Minimalist terminal text editor · C++17 · Linux and Windows (macOS planned)*
 
 ## Introduction
 
-`Recludium` is a text editor that runs in a **terminal**: a text-based window where users enter commands and interact with programs using the keyboard, rather than through graphical windows and a mouse. It takes inspiration from **nano**, a widely used, beginner-friendly terminal editor, but is written from scratch in **C++17** (the 2017 version of the C++ programming language). Its primary goal is to use as few system resources as possible: processor time, memory and disk space.
+`Nib` is a text editor that runs in a **terminal**: a text-based window where users enter commands and interact with programs using the keyboard, rather than through graphical windows and a mouse. It takes inspiration from **nano**, a widely used, beginner-friendly terminal editor, but is written from scratch in **C++17** (the 2017 version of the C++ programming language). Its primary goal is to use as few system resources as possible: processor time, memory and disk space.
 
-In version 0.1, `Recludium` can open, edit and save text files on Linux and Windows. The project is being developed by a team of four. This document is intended for both people joining the project and readers who are not developers. It explains how to build the project ([§2](#2-building-the-project)), how its files are organised ([§3](#3-project-architecture)), how its main components work ([§4](#4-the-platform-layer-platformh)–[§10](#10-keyboard-shortcuts)), which coding conventions to follow ([§11](#11-coding-conventions)), what remains to be done ([§12](#12-known-limitations-and-future-improvements)), and how to contribute ([§13](#13-contribution-guide)). Technical terms are explained when they first appear. References and acknowledgements are listed at the end ([§14](#14-references) and [§15](#15-acknowledgements)).
+In version 0.1, `Nib` can open, edit and save text files on Linux and Windows. The project is being developed by a team of four. This document is intended for both people joining the project and readers who are not developers. It explains how to build the project ([§2](#2-building-the-project)), how its files are organised ([§3](#3-project-architecture)), how its main components work ([§4](#4-the-platform-layer-platformh)–[§10](#10-keyboard-shortcuts)), which coding conventions to follow ([§11](#11-coding-conventions)), what remains to be done ([§12](#12-known-limitations-and-future-improvements)), and how to contribute ([§13](#13-contribution-guide)). Technical terms are explained when they first appear. References and acknowledgements are listed at the end ([§14](#14-references) and [§15](#15-acknowledgements)).
 
 ## 1. Objectives
 
-`Recludium` is a terminal-based text editor inspired by nano. Its main objective is to use as few system resources as possible:
+`Nib` is a terminal-based text editor inspired by nano. Its main objective is to use as few system resources as possible:
 
 - **CPU: 0% while idle.** The editor blocks while waiting for a key press. It does not use a timer, an active waiting loop (a loop that continuously checks for events), or periodic screen redraws.
 - **RAM: a few hundred KB** for small files. The text buffer starts with 1 KB of allocated space and doubles in capacity when necessary.
@@ -48,10 +48,10 @@ Run the following commands from the root directory of the project:
 ```sh
 cmake -S . -B build -G Ninja
 cmake --build build
-./build/Recludium filename.txt
+./build/Nib filename.txt
 ```
 
-On Linux, `-G Ninja` is optional if you want to use CMake's default generator. On Windows, the executable is `build/Recludium.exe`.
+On Linux, `-G Ninja` is optional if you want to use CMake's default generator. On Windows, the executable is `build/Nib.exe`.
 
 To create a debug build, add `-DCMAKE_BUILD_TYPE=Debug` to the first command:
 
@@ -389,7 +389,7 @@ The following resources informed the design and implementation of the project:
 - Craig A. Finseth, *The Craft of Text Editing* (1991): a reference work on text-editor design, including gap buffers.
 - Salvatore Sanfilippo (antirez), [kilo](https://github.com/antirez/kilo): a small text editor written in C, demonstrating raw terminal mode and rendering with a single write.
 - Paul Williams, [Build Your Own Text Editor](https://viewsourcecode.org/snaptoad/one/build-your-own-text-editor.html): a tutorial that rebuilds kilo step by step.
-- [GNU nano](https://www.nano-editor.org/): the editor whose layout and shortcuts inspired `Recludium`.
+- [GNU nano](https://www.nano-editor.org/): the editor whose layout and shortcuts inspired `Nib`.
 - ECMA-48, *Control Functions for Coded Character Sets*: the standard defining ANSI control sequences.
 - [XTerm Control Sequences](https://invisible-island.net/xterm/ctlseqs/ctlseqs.html): a detailed reference for terminal control sequences.
 - Microsoft's [Console Virtual Terminal Sequences](https://learn.microsoft.com/en-us/windows/console/console-virtual-terminal-sequences): documentation for ANSI-style sequences on Windows.
